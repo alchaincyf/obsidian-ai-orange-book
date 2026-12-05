@@ -2,6 +2,8 @@
 
 > Build an AI-powered personal knowledge management system from scratch. Free, open-source, continuously updated.
 
+> 📖 **Read Online (Official Web Edition, Chinese — TOC navigation, chapter search & mobile layout):** [Read free on huasheng.ai →](https://www.huasheng.ai/orange-books/obsidian-ai/?utm_source=github&utm_medium=readme&utm_campaign=obsidian-ai-orange-book)
+
 ![Cover](screenshots/cover.png)
 
 ## What's Inside

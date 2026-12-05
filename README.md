@@ -4,6 +4,8 @@
 >
 > 中文版最新：**v261020**（2026-10-20），基于 Obsidian 1.14.4、Claude Code 2.1.287 实测更新，新增约 30 张实测截图。
 
+> 📖 **在线网页版阅读（支持目录跳转、章节检索与移动端排版）**：[在 huasheng.ai 免费阅读全书 →](https://www.huasheng.ai/orange-books/obsidian-ai/?utm_source=github&utm_medium=readme&utm_campaign=obsidian-ai-orange-book)
+
 <p align="center">
   <img src="assets/hero.gif" alt="obsidian-ai-orange-book Hero Animation" />
   <br/>
