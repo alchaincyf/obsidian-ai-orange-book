@@ -110,3 +110,5 @@ https://www.workbuddy.cn/space/d/g5E78ejX962o977geKeOjj
 ## 许可
 
 本作品免费分享，用于学习交流。欢迎转载和引用，请注明出处。
+
+**花叔的其他作品**：[Bird Album 鸟类图鉴](https://birdalbum.com/zh/?utm_source=github&utm_medium=readme&utm_campaign=footer-obsidian-ai-orange-book)，世界上每一种鸟一张插画 · [Sea Album 海洋生物图鉴](https://seaalbum.com/zh/?utm_source=github&utm_medium=readme&utm_campaign=footer-obsidian-ai-orange-book)，按颜色和类别认海洋生物 · [全部作品](https://www.huasheng.ai/works/?utm_source=github&utm_medium=readme&utm_campaign=footer-obsidian-ai-orange-book)

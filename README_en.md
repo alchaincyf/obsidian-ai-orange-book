@@ -86,3 +86,5 @@ This is part of the **Orange Book Series** -- a collection of free, in-depth gui
 ## License
 
 This work is shared freely for educational purposes. Feel free to share and reference with attribution.
+
+**More from Huashu:** [Bird Album](https://birdalbum.com/?utm_source=github&utm_medium=readme&utm_campaign=footer-obsidian-ai-orange-book), an illustration of every bird species · [Sea Album](https://seaalbum.com/en/?utm_source=github&utm_medium=readme&utm_campaign=footer-obsidian-ai-orange-book), sea creatures by color and type · [All projects](https://www.huasheng.ai/works/?utm_source=github&utm_medium=readme&utm_campaign=footer-obsidian-ai-orange-book)
